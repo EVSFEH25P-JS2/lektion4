@@ -1,0 +1,18 @@
+.programming-list {
+  margin-top: 5rem;
+}
+
+.input-span {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.input-span input {
+  width: 4rem;
+}
+
+.filter-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
